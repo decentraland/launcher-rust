@@ -4,7 +4,7 @@ version = 4
 
 [[package]]
 name = "Decentraland-Launcher"
-version = "1.24.0"
+version = "1.24.4"
 dependencies = [
  "anyhow",
  "dcl-launcher-core",
@@ -506,9 +506,9 @@ checksum = "7c74b8349d32d297c9134b8c88677813a227df8f779daa29bfc29c183fe3dca6"
 
 [[package]]
 name = "cookie"
-version = "0.18.2"
+version = "0.18.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "1a373e3602691c3cdea496d2f0ee5935151e6168fe87739483c463db1b2f2f87"
+checksum = "d55f2d6c30eeec7d5c6f98bd4395d4abb1895629eab97ee6522d340623615f8a"
 dependencies = [
  "time",
  "version_check",
@@ -741,7 +741,7 @@ dependencies = [
 
 [[package]]
 name = "dcl-launcher-core"
-version = "1.24.0"
+version = "1.24.4"
 dependencies = [
  "anyhow",
  "core-foundation 0.10.1",
